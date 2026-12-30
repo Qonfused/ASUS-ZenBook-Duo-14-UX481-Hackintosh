@@ -249,11 +249,13 @@ Refer to the [CHANGELOG](/docs/CHANGELOG.md) or [SemVer board](https://github.co
     <tr>
       <td>Wi-Fi</td>
       <td rowspan=2>Intel AX201<br>(Wi-Fi 6 + Bluetooth 5.0)</td>
-      <td rowspan=2 style="text-align: center;">✅</td>
-      <td rowspan=2>Fully supported (with limited Continuity support).</td>
+      <td style="text-align: center;">10.15-14</td>
+      <td>The bundled AirportItlwm drivers stop at Sonoma. See <a href="#intel-ax201">Intel AX201</a> before upgrading.</td>
     </tr>
     <tr>
       <td>Bluetooth</td>
+      <td style="text-align: center;">✅</td>
+      <td>Limited Continuity support.</td>
     </tr>
   <!-- Storage -->
     <tr>
@@ -403,6 +405,12 @@ To enable **iServices** functionality, you can:
   - Refer to the [**.serialdata.example**](/src/.serialdata.example) file for an example of the entry format.
 
 Refer to the [Install Guide](https://github.com/Qonfused/ASUS-ZenBook-Duo-14-UX481-Hackintosh/wiki/Install-Guide) and [Post-Install Guide](https://github.com/Qonfused/ASUS-ZenBook-Duo-14-UX481-Hackintosh/wiki/Post-Install-Guide) for installation instructions.
+
+#### Intel AX201
+
+The [AirportItlwm entries](/src/build.yml#L36-L72) cover Darwin 19.0.0 through 23.99.99. OpenCore skips all six Wi-Fi entries on Sequoia and Tahoe. Have another way to get online before upgrading. Raising `MaxKernel` does not make the Sonoma driver compatible.
+
+If you added BTLEAdvFixup yourself, don't load it alongside the bundled IntelBTPatcher. They hook the same function. Before a macOS update, follow the [driver's update instructions](https://github.com/retropineaple/ForbiddenItlwm/blob/v0.8.0-alpha.2/docs/INSTALL.md#before-a-macos-update). Keep wired input available if you disable the Bluetooth fixups.
 
 ## 🔥 Contributing
 Contributions of any size to this project are always welcome!
