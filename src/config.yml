@@ -113,12 +113,18 @@ ACPI:
   @override
   Patch:
     # Companion to src/ACPI/SSDT-ATKD.dsl -> EFI/OC/ACPI/SSDT-ATKD.aml
-    - Comment:                        String  | "[ATKD] FN+F4 - Rename _Q0E to XQ0E"
+    - Base:                           String  | "_SB.PCI0.LPCB.EC0._Q0E"
+      Comment:                        String  | "[ATKD] FN+F4 - Rename _Q0E to XQ0E"
+      Count:                          Number  | 1
       Find:                           Data    | <5F513045>
       Replace:                        Data    | <58513045>
-    - Comment:                        String  | "[ATKD] FN+F5 - Rename _Q0F to XQ0F"
+      TableSignature:                 Data    | <44534454> # DSDT
+    - Base:                           String  | "_SB.PCI0.LPCB.EC0._Q0F"
+      Comment:                        String  | "[ATKD] FN+F5 - Rename _Q0F to XQ0F"
+      Count:                          Number  | 1
       Find:                           Data    | <5F513046>
       Replace:                        Data    | <58513046>
+      TableSignature:                 Data    | <44534454> # DSDT
     # Companion to src/ACPI/SSDT-GPIO.dsl -> EFI/OC/ACPI/SSDT-GPIO.aml
     - Base:                           String  | "_SB.PCI0.I2C1.ETPD"
       Comment:                        String  | "[GPI0] Trackpad - Rename _CRS to XCRS"
@@ -136,9 +142,12 @@ ACPI:
       Find:                           Data    | <5F435253>
       Replace:                        Data    | <58435253>
     # Companion to src/ACPI/SSDT-GPRW.dsl -> EFI/OC/ACPI/SSDT-GPRW.aml
-    - Comment:                        String  | "[GPRW] Instant Wake fix - Rename GPRW to XPRW"
+    - Base:                           String  | "GPRW"
+      Comment:                        String  | "[GPRW] Instant Wake fix - Rename GPRW to XPRW"
+      Count:                          Number  | 1
       Find:                           Data    | <47505257 02>
       Replace:                        Data    | <58505257 02>
+      TableSignature:                 Data    | <44534454> # DSDT
 
 ################################################################################
 #                           BIOS/firmware related fixes                        #
