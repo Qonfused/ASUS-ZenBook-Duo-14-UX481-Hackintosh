@@ -24,11 +24,11 @@ Drivers:
   # Required for booting from built-in microSD reader
   - Rts5227S
 Kexts:
-  Lilu: latest
-  WhateverGreen: latest
-  AppleALC: latest
+  Lilu: acidanthera/Lilu=1.7.2
+  WhateverGreen: acidanthera/WhateverGreen=1.7.1
+  AppleALC: acidanthera/AppleALC=1.9.8
   # VirtualSMC + plugins
-  VirtualSMC: latest
+  VirtualSMC: acidanthera/VirtualSMC=1.3.8
   AsusSMC: Qonfused/AsusSMC=1.5.2
   SMCBatteryManager: "*"
   SMCProcessor: "*"
@@ -82,7 +82,7 @@ Kexts:
   IntelBTPatcher: "*"
   # Misc. Lilu plugins
   AzureWaveUVCFix: Qonfused/AzureWaveUVCFix=latest
-  CpuTscSync: latest
+  CpuTscSync: acidanthera/CpuTscSync=1.1.2
   DuoLink:
     specifier: Qonfused/DuoLink=latest
     bundled:
@@ -90,10 +90,10 @@ Kexts:
   DuoLinkTouch:
     specifier: "*"
   DiskArbitrationFixup: Qonfused/DiskArbitrationFixup=latest
-  ECEnabler: 1Revenger1/ECEnabler=latest
-  FeatureUnlock: latest
-  HibernationFixup: latest
-  NVMeFix: latest
+  ECEnabler: averycblack/ECEnabler=1.0.6
+  FeatureUnlock: acidanthera/FeatureUnlock=1.1.8
+  HibernationFixup: acidanthera/HibernationFixup=1.5.4
+  NVMeFix: acidanthera/NVMeFix=1.1.3
   RealtekCardReader: 0xFireWolf/RealtekCardReader=latest
   RealtekCardReaderFriend: 0xFireWolf/RealtekCardReaderFriend=latest
   RestrictEvents: latest

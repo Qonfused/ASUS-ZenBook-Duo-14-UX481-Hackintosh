@@ -125,12 +125,12 @@ dependencies:
       revision: '{ SHA1: 4ac4c79bc7e34f8764038fc382630a29eb46213d }'
     AppleALC:
       build: DEBUG
-      version: 1.9.5
-      url: 'https://github.com/dortania/build-repo/releases/download/AppleALC-b3cd81e/AppleALC-1.9.5-DEBUG.zip'
-      resolution: 'acidanthera/AppleALC@github:1.9.5#commit=b3cd81e1b023d563c516b979293ee3d0270ff7bd'
-      specifier: 'acidanthera/AppleALC@github'
+      version: 1.9.8
+      url: 'https://github.com/acidanthera/AppleALC/releases/download/1.9.8/AppleALC-1.9.8-DEBUG.zip'
+      resolution: 'acidanthera/AppleALC@github:1.9.8#commit=c44a22fb41876e9c19a93e89454e2efa18006735'
+      specifier: 'acidanthera/AppleALC@github:1.9.8'
       kind: Kext
-      revision: '{ SHA1: b3cd81e1b023d563c516b979293ee3d0270ff7bd }'
+      revision: '{ SHA1: c44a22fb41876e9c19a93e89454e2efa18006735 }'
     AsusSMC:
       build: DEBUG
       version: 1.5.2
@@ -158,11 +158,11 @@ dependencies:
     CpuTscSync:
       build: DEBUG
       version: 1.1.2
-      url: 'https://github.com/dortania/build-repo/releases/download/CpuTscSync-68110b6/CpuTscSync-1.1.2-DEBUG.zip'
-      resolution: 'acidanthera/CpuTscSync@github:1.1.2#commit=68110b61cb68c642acc31839d5aecd5d36b8d1ca'
-      specifier: 'acidanthera/CpuTscSync@github'
+      url: 'https://github.com/acidanthera/CpuTscSync/releases/download/1.1.2/CpuTscSync-1.1.2-DEBUG.zip'
+      resolution: 'acidanthera/CpuTscSync@github:1.1.2#commit=92f2ee5fb063b822962fbe6a1288b9dbcd070e99'
+      specifier: 'acidanthera/CpuTscSync@github:1.1.2'
       kind: Kext
-      revision: '{ SHA1: 68110b61cb68c642acc31839d5aecd5d36b8d1ca }'
+      revision: '{ SHA1: 92f2ee5fb063b822962fbe6a1288b9dbcd070e99 }'
     DiskArbitrationFixup:
       build: DEBUG
       version: 1.0.0
@@ -181,28 +181,28 @@ dependencies:
       revision: '{ SHA1: 3e39ccca0662b37e838a40aa0d5dbe1bb84b8d68 }'
     ECEnabler:
       build: DEBUG
-      version: 1.0.5
-      url: 'https://github.com/1Revenger1/ECEnabler/releases/download/1.0.5/ECEnabler-1.0.5-DEBUG.zip'
-      resolution: '1Revenger1/ECEnabler@github:1.0.5#commit=bd81da698fdd2012d7508595113efcb7d9a6d990'
-      specifier: '1Revenger1/ECEnabler@github:latest'
+      version: 1.0.6
+      url: 'https://github.com/averycblack/ECEnabler/releases/download/1.0.6/ECEnabler-1.0.6-DEBUG.zip'
+      resolution: 'averycblack/ECEnabler@github:1.0.6#commit=29dcde79b51a082ab9816184eb5ccdf3c5115a97'
+      specifier: 'averycblack/ECEnabler@github:1.0.6'
       kind: Kext
-      revision: '{ SHA1: bd81da698fdd2012d7508595113efcb7d9a6d990 }'
+      revision: '{ SHA1: 29dcde79b51a082ab9816184eb5ccdf3c5115a97 }'
     FeatureUnlock:
       build: DEBUG
       version: 1.1.8
-      url: 'https://github.com/dortania/build-repo/releases/download/FeatureUnlock-934b64b/FeatureUnlock-1.1.8-DEBUG.zip'
-      resolution: 'acidanthera/FeatureUnlock@github:1.1.8#commit=934b64b31b13f1a3aafeefa4d9eb0007f703cbc2'
-      specifier: 'acidanthera/FeatureUnlock@github'
+      url: 'https://github.com/acidanthera/FeatureUnlock/releases/download/1.1.8/FeatureUnlock-1.1.8-DEBUG.zip'
+      resolution: 'acidanthera/FeatureUnlock@github:1.1.8#commit=a7496bacee9545978658938f64668121a9b9bd04'
+      specifier: 'acidanthera/FeatureUnlock@github:1.1.8'
       kind: Kext
-      revision: '{ SHA1: 934b64b31b13f1a3aafeefa4d9eb0007f703cbc2 }'
+      revision: '{ SHA1: a7496bacee9545978658938f64668121a9b9bd04 }'
     HibernationFixup:
       build: DEBUG
-      version: 1.5.3
-      url: 'https://github.com/dortania/build-repo/releases/download/HibernationFixup-afd1923/HibernationFixup-1.5.3-DEBUG.zip'
-      resolution: 'acidanthera/HibernationFixup@github:1.5.3#commit=afd192378c5ca0318964daf11a97e4ab075073cb'
-      specifier: 'acidanthera/HibernationFixup@github'
+      version: 1.5.4
+      url: 'https://github.com/acidanthera/HibernationFixup/releases/download/1.5.4/HibernationFixup-1.5.4-DEBUG.zip'
+      resolution: 'acidanthera/HibernationFixup@github:1.5.4#commit=99c056dc92690f49f458ded1d1ccec51d6ee97c9'
+      specifier: 'acidanthera/HibernationFixup@github:1.5.4'
       kind: Kext
-      revision: '{ SHA1: afd192378c5ca0318964daf11a97e4ab075073cb }'
+      revision: '{ SHA1: 99c056dc92690f49f458ded1d1ccec51d6ee97c9 }'
     IntelBluetoothFirmware:
       build: DEBUG
       version: 2.4.0
@@ -213,20 +213,20 @@ dependencies:
       revision: '{ SHA1: b9127f5e1ede477577470cc4d4f55134a2901f5b }'
     Lilu:
       build: DEBUG
-      version: 1.7.1
-      url: 'https://github.com/dortania/build-repo/releases/download/Lilu-41269ae/Lilu-1.7.1-DEBUG.zip'
-      resolution: 'acidanthera/Lilu@github:1.7.1#commit=41269ae2b2bc9d3b21a710a86237d239568bc6d2'
-      specifier: 'acidanthera/Lilu@github'
+      version: 1.7.2
+      url: 'https://github.com/acidanthera/Lilu/releases/download/1.7.2/Lilu-1.7.2-DEBUG.zip'
+      resolution: 'acidanthera/Lilu@github:1.7.2#commit=e4748cc081bf060302c7d3c44a643ce1d11b7e1d'
+      specifier: 'acidanthera/Lilu@github:1.7.2'
       kind: Kext
-      revision: '{ SHA1: 41269ae2b2bc9d3b21a710a86237d239568bc6d2 }'
+      revision: '{ SHA1: e4748cc081bf060302c7d3c44a643ce1d11b7e1d }'
     NVMeFix:
       build: DEBUG
       version: 1.1.3
-      url: 'https://github.com/dortania/build-repo/releases/download/NVMeFix-bde96c5/NVMeFix-1.1.3-DEBUG.zip'
-      resolution: 'acidanthera/NVMeFix@github:1.1.3#commit=bde96c5aef90715ee95687a8e49e7664ee870fb2'
-      specifier: 'acidanthera/NVMeFix@github'
+      url: 'https://github.com/acidanthera/NVMeFix/releases/download/1.1.3/NVMeFix-1.1.3-DEBUG.zip'
+      resolution: 'acidanthera/NVMeFix@github:1.1.3#commit=6358326a01a051f888fc38ab80efea86d64574a5'
+      specifier: 'acidanthera/NVMeFix@github:1.1.3'
       kind: Kext
-      revision: '{ SHA1: bde96c5aef90715ee95687a8e49e7664ee870fb2 }'
+      revision: '{ SHA1: 6358326a01a051f888fc38ab80efea86d64574a5 }'
     RealtekCardReader:
       build: DEBUG
       version: 0.9.7
@@ -267,12 +267,12 @@ dependencies:
       revision: '{ SHA256: 872f8d5644ba2358dead1fdd657979dd76c1408546efa9411a44e8a8106e6732 }'
     VirtualSMC:
       build: DEBUG
-      version: 1.3.6
-      url: 'https://github.com/dortania/build-repo/releases/download/VirtualSMC-03ff310/VirtualSMC-1.3.6-DEBUG.zip'
-      resolution: 'acidanthera/VirtualSMC@github:1.3.6#commit=03ff31014d1e0388b2714479add66b01817f5362'
-      specifier: 'acidanthera/VirtualSMC@github'
+      version: 1.3.8
+      url: 'https://github.com/acidanthera/VirtualSMC/releases/download/1.3.8/VirtualSMC-1.3.8-DEBUG.zip'
+      resolution: 'acidanthera/VirtualSMC@github:1.3.8#commit=b15991dd87e36a102bf159ea56490e3126245590'
+      specifier: 'acidanthera/VirtualSMC@github:1.3.8'
       kind: Kext
-      revision: '{ SHA1: 03ff31014d1e0388b2714479add66b01817f5362 }'
+      revision: '{ SHA1: b15991dd87e36a102bf159ea56490e3126245590 }'
     VoodooGPIO:
       build: RELEASE
       version: 2.9.1
@@ -315,12 +315,12 @@ dependencies:
       revision: '{ SHA1: bdbf80639936701337f4574bae8c3ea25bb8dd3d }'
     WhateverGreen:
       build: DEBUG
-      version: 1.7.0
-      url: 'https://github.com/dortania/build-repo/releases/download/WhateverGreen-bc1b7c3/WhateverGreen-1.7.0-DEBUG.zip'
-      resolution: 'acidanthera/WhateverGreen@github:1.7.0#commit=bc1b7c334eefd00a9cf30429d686764c18ed59ae'
-      specifier: 'acidanthera/WhateverGreen@github'
+      version: 1.7.1
+      url: 'https://github.com/acidanthera/WhateverGreen/releases/download/1.7.1/WhateverGreen-1.7.1-DEBUG.zip'
+      resolution: 'acidanthera/WhateverGreen@github:1.7.1#commit=0762cecc2a70054cd4dc3cf4d08979aca6acd9bb'
+      specifier: 'acidanthera/WhateverGreen@github:1.7.1'
       kind: Kext
-      revision: '{ SHA1: bc1b7c334eefd00a9cf30429d686764c18ed59ae }'
+      revision: '{ SHA1: 0762cecc2a70054cd4dc3cf4d08979aca6acd9bb }'
   OpenCorePkg:
     OcBinaryData:
       build: DEBUG
