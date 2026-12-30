@@ -262,6 +262,23 @@ DeviceProperties:
       framebuffer-patch-enable:       Data    | <01000000>
 
 ################################################################################
+#                           Networking/Bluetooth fixes                         #
+################################################################################
+
+# Intel Bluetooth with BlueToolFixup on macOS 12 and later.
+# - https://github.com/acidanthera/BrcmPatchRAM/blob/2.7.0/README.md#bluetoolfixupkext
+NVRAM:
+  Add:
+    7C436110-AB2A-4BBB-A880-FE41995C9F82:
+      bluetoothExternalDongleFailed:  Data    | <00>
+      bluetoothInternalControllerInfo: Data   | <00000000 00000000 00000000 0000>
+  Delete:
+    @append
+    7C436110-AB2A-4BBB-A880-FE41995C9F82:
+      - "bluetoothExternalDongleFailed"
+      - "bluetoothInternalControllerInfo"
+
+################################################################################
 #                             Audio related fixes                              #
 ################################################################################
 
