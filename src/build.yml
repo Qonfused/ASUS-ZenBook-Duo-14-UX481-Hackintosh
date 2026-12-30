@@ -71,7 +71,7 @@ Kexts:
       MaxKernel: "19.99.99"
       MinKernel: "19.0.0"
   BlueToolFixup:
-    specifier: acidanthera/BrcmPatchRAM=latest
+    specifier: acidanthera/BrcmPatchRAM=2.7.2
     properties:
       MinKernel: "21.0.0"
   IntelBluetoothFirmware: OpenIntelWireless/IntelBluetoothFirmware=latest
