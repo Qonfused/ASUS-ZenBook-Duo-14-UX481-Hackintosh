@@ -253,12 +253,12 @@ dependencies:
       revision: '{ SHA1: 41eb8cb8c1caf737eb6636638a1c76d0679c6400 }'
     USBToolBox:
       build: DEBUG
-      version: 1.1.1
-      url: 'https://github.com/USBToolBox/kext/releases/download/1.1.1/USBToolBox-1.1.1-DEBUG.zip'
-      resolution: 'USBToolbox/kext@github:1.1.1#commit=6cf7126a968cb6d7c24aaf6d362f0af47badd842'
-      specifier: 'USBToolbox/kext@github:latest'
+      version: 1.2.0
+      url: 'https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-DEBUG.zip'
+      resolution: 'USBToolBox/kext@github:1.2.0#commit=a22ea1ebbd7706da4eaf31b655796dad744c3ca8'
+      specifier: 'USBToolBox/kext@github:1.2.0'
       kind: Kext
-      revision: '{ SHA1: 6cf7126a968cb6d7c24aaf6d362f0af47badd842 }'
+      revision: '{ SHA1: a22ea1ebbd7706da4eaf31b655796dad744c3ca8 }'
     UTBMap:
       path: ./Kexts/UTBMap.kext
       resolution: 'UTBMap@file:Kexts/UTBMap.kext#checksum=872f8d5644ba2358dead1fdd657979dd76c1408546efa9411a44e8a8106e6732'
