@@ -46,10 +46,10 @@ dependencies:
       revision: '{ SHA256: 3fc5d08444ad35715f50203369ffaa748b1d4ec60f03f37f48b454f3292413bf }'
     SSDT-GPRW:
       path: './ACPI/SSDT-GPRW.dsl'
-      resolution: 'SSDT-GPRW@file:ACPI/SSDT-GPRW.dsl#checksum=c70ecd13e447b535346f8c5f2630c7583298f96d8a340e9f969ed6c46037d9f7'
+      resolution: 'SSDT-GPRW@file:ACPI/SSDT-GPRW.dsl#checksum=ceb583414e981d7f7f805a7df4ed76984c3de762c89120cc887b21ce525c51f6'
       specifier: 'SSDT-GPRW@file:ACPI/SSDT-GPRW.dsl'
       kind: SSDT
-      revision: '{ SHA256: c70ecd13e447b535346f8c5f2630c7583298f96d8a340e9f969ed6c46037d9f7 }'
+      revision: '{ SHA256: ceb583414e981d7f7f805a7df4ed76984c3de762c89120cc887b21ce525c51f6 }'
     SSDT-KBLC:
       path: './ACPI/SSDT-KBLC.dsl'
       resolution: 'SSDT-KBLC@file:ACPI/SSDT-KBLC.dsl#checksum=06d4bb05ac3a2c0a033195edc682a21a480805a5549abfec546c49bb4493a696'
