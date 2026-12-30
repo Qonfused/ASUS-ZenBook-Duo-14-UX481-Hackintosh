@@ -41,7 +41,7 @@ NVRAM:
     7C436110-AB2A-4BBB-A880-FE41995C9F82:
       prev-lang:kbd:                  String  | "en-US:0"
 @ifdef(RELEASE)
-      boot-args:                      String  | "-v keepsyms=1 asussmcfans=2 -asussmcrawfan"
+      boot-args:                      String  | "-v keepsyms=1 asussmcfans=2 -asussmcrawfan ps2kbdonly=1"
 @endif
 
 ################################################################################
@@ -100,7 +100,8 @@ NVRAM:
       # `debug=0x100`     (debug mask; disables watchdog to avoid panic reboot)
       # `keepsyms=1`      (show panic log debug symbols)
       # `msgbuf=1048576`  (Resizes kernel msg buffer to 1 MB; avoids truncation)
-      boot-args:                      String  | "-v debug=0x100 keepsyms=1 msgbuf=1048576 asussmcfans=2 -asussmcrawfan"
+      # `ps2kbdonly=1`    (skip PS/2 mouse probes; the trackpad uses I2C)
+      boot-args:                      String  | "-v debug=0x100 keepsyms=1 msgbuf=1048576 asussmcfans=2 -asussmcrawfan ps2kbdonly=1"
 @endif
 
 #endregion
