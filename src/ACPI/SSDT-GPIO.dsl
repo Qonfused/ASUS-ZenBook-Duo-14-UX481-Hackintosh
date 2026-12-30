@@ -34,7 +34,7 @@ DefinitionBlock ("", "SSDT", 2, "UX481", "GPI0", 0x00000000)
                 "\\_SB.PCI0.GPI0", 0x00, ResourceConsumer, ,
                 )
                 {   // Pin list
-                    0x0055
+                    0x006D  // TOUCHPAD_INTR# is GPP_D13 (GPIO base 0x60 + 13).
                 }
         })
         
@@ -56,35 +56,39 @@ DefinitionBlock ("", "SSDT", 2, "UX481", "GPI0", 0x00000000)
     }
 
     // GPIO - Primary Display Touchscreen
-    Scope (_SB.PCI0.I2C0.TPL1)
+    // The UX481FA DSDT has no TPL1. Only override the method OpenCore renamed.
+    If (CondRefOf (\_SB.PCI0.I2C0.TPL1.XCRS))
     {
-        Name (SBFG, ResourceTemplate ()
+        Scope (_SB.PCI0.I2C0.TPL1)
         {
-            GpioInt (Level, ActiveLow, ExclusiveAndWake, PullDefault, 0x0000,
-                "\\_SB.PCI0.GPI0", 0x00, ResourceConsumer, ,
-                )
-                {   // Pin list
-                    0x0072
-                }
-        })
-        
-        Method (_CRS, 0, Serialized)
-        {
-            Name (SBFB, ResourceTemplate ()
+            Name (SBFG, ResourceTemplate ()
             {
-                I2cSerialBusV2 (0x0010, ControllerInitiated, 0x00061A80,
-                    AddressingMode7Bit, "\\_SB.PCI0.I2C0",
-                    0x00, ResourceConsumer, _Y00, Exclusive,
+                GpioInt (Level, ActiveLow, ExclusiveAndWake, PullDefault, 0x0000,
+                    "\\_SB.PCI0.GPI0", 0x00, ResourceConsumer, ,
                     )
+                    {   // Pin list
+                        0x0072
+                    }
             })
-            CreateWordField(SBFB, \_SB.PCI0.I2C0.TPL1._CRS._Y00._ADR, ADR0)
-            ADR0 = 0x10 // DerefOf (SADR [MTLI])
 
-            If (_OSI ("Darwin"))
+            Method (_CRS, 0, Serialized)
             {
-                Return (ConcatenateResTemplate (SBFB, SBFG))
+                Name (SBFB, ResourceTemplate ()
+                {
+                    I2cSerialBusV2 (0x0010, ControllerInitiated, 0x00061A80,
+                        AddressingMode7Bit, "\\_SB.PCI0.I2C0",
+                        0x00, ResourceConsumer, _Y00, Exclusive,
+                        )
+                })
+                CreateWordField(SBFB, \_SB.PCI0.I2C0.TPL1._CRS._Y00._ADR, ADR0)
+                ADR0 = 0x10 // DerefOf (SADR [MTLI])
+
+                If (_OSI ("Darwin"))
+                {
+                    Return (ConcatenateResTemplate (SBFB, SBFG))
+                }
+                Else { Return (XCRS ()) }
             }
-            Else { Return (XCRS ()) }
         }
     }
 
