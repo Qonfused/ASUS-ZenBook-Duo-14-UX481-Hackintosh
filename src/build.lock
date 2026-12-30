@@ -149,12 +149,12 @@ dependencies:
       revision: '{ SHA1: c6ef7d14c972eda5bd5b2e7a903ba55fc4d79400 }'
     BlueToolFixup:
       build: DEBUG
-      version: 2.7.0
-      url: 'https://github.com/acidanthera/BrcmPatchRAM/releases/download/2.7.0/BrcmPatchRAM-2.7.0-DEBUG.zip'
-      resolution: 'acidanthera/BrcmPatchRAM@github:2.7.0#commit=5b45ad91195110ebc419f235ba3642768e1a9230'
-      specifier: 'acidanthera/BrcmPatchRAM@github:latest'
+      version: 2.7.2
+      url: 'https://github.com/acidanthera/BrcmPatchRAM/releases/download/2.7.2/BrcmPatchRAM-2.7.2-DEBUG.zip'
+      resolution: 'acidanthera/BrcmPatchRAM@github:2.7.2#commit=aef376bb1e7e27cabc61da7edfb1a88fac7f7acc'
+      specifier: 'acidanthera/BrcmPatchRAM@github:2.7.2'
       kind: Kext
-      revision: '{ SHA1: 5b45ad91195110ebc419f235ba3642768e1a9230 }'
+      revision: '{ SHA1: aef376bb1e7e27cabc61da7edfb1a88fac7f7acc }'
     CpuTscSync:
       build: DEBUG
       version: 1.1.2
