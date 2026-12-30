@@ -40,10 +40,10 @@ dependencies:
       revision: '{ SHA256: 49ba0195688fe1b74bfa00ff331a8a2cea8e833c2d2b350a5319b8d4db55d609 }'
     SSDT-GPIO:
       path: './ACPI/SSDT-GPIO.dsl'
-      resolution: 'SSDT-GPIO@file:ACPI/SSDT-GPIO.dsl#checksum=3fc5d08444ad35715f50203369ffaa748b1d4ec60f03f37f48b454f3292413bf'
+      resolution: 'SSDT-GPIO@file:ACPI/SSDT-GPIO.dsl#checksum=76ed22f90a145bcdaf12b376c3f2aa6e6afbae26736f8425fced537df2dd2b64'
       specifier: 'SSDT-GPIO@file:ACPI/SSDT-GPIO.dsl'
       kind: SSDT
-      revision: '{ SHA256: 3fc5d08444ad35715f50203369ffaa748b1d4ec60f03f37f48b454f3292413bf }'
+      revision: '{ SHA256: 76ed22f90a145bcdaf12b376c3f2aa6e6afbae26736f8425fced537df2dd2b64 }'
     SSDT-GPRW:
       path: './ACPI/SSDT-GPRW.dsl'
       resolution: 'SSDT-GPRW@file:ACPI/SSDT-GPRW.dsl#checksum=c70ecd13e447b535346f8c5f2630c7583298f96d8a340e9f969ed6c46037d9f7'
