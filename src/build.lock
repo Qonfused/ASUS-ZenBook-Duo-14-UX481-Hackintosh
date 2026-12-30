@@ -10,10 +10,10 @@ dependencies:
   ACPI:
     SSDT-ALSD:
       path: './ACPI/SSDT-ALSD.dsl'
-      resolution: 'SSDT-ALSD@file:ACPI/SSDT-ALSD.dsl#checksum=adb8c55ce3203d1b8427b1808a0be44d15f64f8704743e84b82fd3e0505c60a9'
+      resolution: 'SSDT-ALSD@file:ACPI/SSDT-ALSD.dsl#checksum=b338e3eb175988a0606ab4f6e7ef29b6f64d1e0464d385a7dc2dcaf2dd5467c7'
       specifier: 'SSDT-ALSD@file:ACPI/SSDT-ALSD.dsl'
       kind: SSDT
-      revision: '{ SHA256: adb8c55ce3203d1b8427b1808a0be44d15f64f8704743e84b82fd3e0505c60a9 }'
+      revision: '{ SHA256: b338e3eb175988a0606ab4f6e7ef29b6f64d1e0464d385a7dc2dcaf2dd5467c7 }'
     SSDT-ATKD:
       path: './ACPI/SSDT-ATKD.dsl'
       resolution: 'SSDT-ATKD@file:ACPI/SSDT-ATKD.dsl#checksum=eb806ffe9b7854a7ed7f11102f28c984f05a74cb73300426d74b8370034cb79f'
