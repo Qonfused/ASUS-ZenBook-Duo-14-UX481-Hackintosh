@@ -27,3 +27,5 @@ DuoLink's [release archives](https://github.com/Qonfused/DuoLink/releases) inclu
 OCE-Build includes the separate VoodooGPIO bundle and excludes the older GPIO plugin from VoodooI2C's bundled dependencies. DuoLinkTouch remains inside DuoLink, with its own OpenCore entry. OCE-Build orders those entries by their declared dependencies, placing Lilu before DuoLink and DuoLink before its companion.
 
 The USB port map in `src/Kexts/UTBMap.kext` is specific to this laptop and stays in source control alongside the ACPI tables.
+
+For the Intel AX201, OpenCore replaces `bluetoothExternalDongleFailed` and `bluetoothInternalControllerInfo` with the [values BlueToolFixup expects](https://github.com/acidanthera/BrcmPatchRAM/blob/2.7.0/README.md#bluetoolfixupkext). This also applies when booting an older macOS release. If you use a different Bluetooth controller, review both `NVRAM > Add` and `NVRAM > Delete` before booting.
