@@ -98,7 +98,7 @@ Kexts:
   RealtekCardReaderFriend: 0xFireWolf/RealtekCardReaderFriend=latest
   RestrictEvents: latest
   # Misc. non-Lilu kexts
-  USBToolBox: USBToolbox/kext=latest
+  USBToolBox: USBToolBox/kext=1.2.0
   UTBMap: "Kexts/UTBMap.kext"
   # Voodoo kexts + plugins
   # DuoLink hooks support the official 2.9.1 RELEASE core and HID binaries.
