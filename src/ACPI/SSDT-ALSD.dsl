@@ -4,11 +4,14 @@
 DefinitionBlock ("", "SSDT", 2, "UX481", "ALSD", 0x00000000)
 {
 	External (_SB_.ATKD, DeviceObj)
-	External (_SB_.ALSD, DeviceObj)
-	External (_SB_.ALSD._ALI, MethodObj)
-	External (ALSE, IntObj)
+	External (ALSD, DeviceObj)
+	External (ALSD._ALI, MethodObj)
+	External (ALSE, UnknownObj)
+	External (LHIH, UnknownObj)
+	External (LLOW, UnknownObj)
 
-	If (_OSI ("Darwin"))
+	// The DSDT references these fields but does not define them.
+	If (_OSI ("Darwin") && CondRefOf (\ALSE) && CondRefOf (\LHIH) && CondRefOf (\LLOW))
 	{
 		// Enables ambient light sensor device.
 		// Reference: (ALSD)
@@ -16,7 +19,7 @@ DefinitionBlock ("", "SSDT", 2, "UX481", "ALSD", 0x00000000)
 
 		Method (_SB.ATKD.ALSS, 0, NotSerialized)
 		{
-			Return (^^ALSD._ALI ())
+			Return (\ALSD._ALI ())
 		}
 
 		// ALS Enable - Unimplemented
